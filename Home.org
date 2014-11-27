@@ -1,6 +1,6 @@
 Welcome to the php-zookeeper wiki!
 
-`
+#+BEGIN_EXAMPLE
 <?php
 
 /**
@@ -55,4 +55,4 @@ while( true ) {
 }
 
 ?>
-`
+#+END_EXAMPLE
