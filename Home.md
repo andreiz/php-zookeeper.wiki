@@ -1,5 +1,6 @@
 Welcome to the php-zookeeper wiki!
 
+<code>
 <?php
 
 /**
@@ -54,3 +55,4 @@ while( true ) {
 }
 
 ?>
+</code>
